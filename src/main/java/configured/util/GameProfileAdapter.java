@@ -13,12 +13,12 @@ import java.util.UUID;
 public class GameProfileAdapter extends TypeAdapter<GameProfileArgument.Result> {
 
     @Override
-    public void write(JsonWriter writer, GameProfileArgument.Result value) throws IOException {
+    public void write(JsonWriter writer, GameProfileArgument.Result value) {
 //        value.getNames(null).forEach(c -> writer.value(String.valueOf(c.id())));
     }
 
     @Override
-    public GameProfileArgument.Result read(JsonReader reader) throws IOException {
+    public GameProfileArgument.Result read(JsonReader reader) {
 //        return Configured.MC_SERVER.services().profileResolver().fetchById(UUID.fromString(reader.nextString())).orElseThrow();
         return null;
     }

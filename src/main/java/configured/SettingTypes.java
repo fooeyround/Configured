@@ -8,9 +8,12 @@ import net.minecraft.world.entity.vehicle.minecart.MinecartTNT;
 public class SettingTypes {
 
     public enum PlayerConnectionSetting {
+        /// Vanilla default
         ALLOW_ALL,
+        /// Allow only ops
         ALLOW_OPS,
-        /// TODO: should this not be removed? Why use this instead of bans? This feature is meant as a general floodgate...
+        // TODO: should this not be removed? Why use this instead of bans? This feature is meant as a general floodgate...
+        /// Uses `playerConnectionBlockList` to determine who to block.
         ALLOW_ONLY_NON_BLOCKED
     }
 
@@ -22,8 +25,11 @@ public class SettingTypes {
     }
 
     public enum PlayerDamageMultiplierType {
+        /// Modify end crystal damage for players
         end_crystal,
+        /// Modify respawn anchor/bed damage for players
         bad_respawn_point,
+        /// Modify TNT Minecart damage for players
         tnt_minecart,
         ;
 

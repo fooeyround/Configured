@@ -86,3 +86,8 @@ jar {
 		rename { "${it}_${inputs.properties.archivesName}"}
 	}
 }
+
+apply from: 'docs.gradle'
+tasks.named('classes') {
+	finalizedBy('generateConfigDocs')
+}
