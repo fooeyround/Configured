@@ -7,7 +7,6 @@ import com.mojang.authlib.GameProfile;
 import configured.Configured;
 import net.minecraft.commands.arguments.GameProfileArgument;
 
-import java.io.IOException;
 import java.util.UUID;
 
 public class GameProfileAdapter extends TypeAdapter<GameProfileArgument.Result> {

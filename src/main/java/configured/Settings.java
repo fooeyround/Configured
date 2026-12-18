@@ -1,7 +1,6 @@
 package configured;
 
 
-import com.mojang.authlib.GameProfile;
 import dev.xpple.betterconfig.api.Config;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
