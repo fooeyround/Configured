@@ -91,3 +91,7 @@ apply from: 'docs.gradle'
 tasks.named('classes') {
 	finalizedBy('generateConfigDocs')
 }
+
+tasks.withType(JavaCompile).configureEach {
+	options.release = 25
+}
